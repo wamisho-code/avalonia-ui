@@ -1,0 +1,32 @@
+﻿<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Design.PreviewWith>
+        <Border  
+            Padding="10"
+            Grid.Column="0"
+            Background="#26588A"
+        >
+            <!-- Add Controls for Previewer Here -->
+            <Button 
+                Content="Hellow world">
+                
+            </Button>
+        </Border>
+    </Design.PreviewWith>
+    <Style Selector="Button">
+            <Setter
+                Property="Foreground" Value="White"></Setter>
+        <Setter
+            Property="FontSize" Value="20"></Setter>
+        <Setter
+            Property="Background" Value="#062F5D"></Setter>
+    </Style>
+    <Style Selector="Button:pointerover /template/ ContentPresenter">
+           <Setter
+                Property="Foreground" Value="#062F5D"></Setter>
+        <Setter
+            Property="FontSize" Value="20"></Setter>
+        <Setter
+            Property="Background" Value="White"></Setter>
+    </Style>
+</Styles>

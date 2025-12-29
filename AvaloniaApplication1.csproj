@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="11.3.10" />
+        <PackageReference Include="Avalonia.Desktop" Version="11.3.10" />
+        <PackageReference Include="Avalonia.Svg.Skia" Version="11.3.0" />
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.10" />
+        <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.10" />
+        <!--Condition below is needed to remove Avalonia.Diagnostics package from build output in Release configuration.-->
+        <PackageReference Include="Avalonia.Diagnostics" Version="11.3.10">
+            <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+            <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Assets\images\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Assets\images\logo (26).png" />
+      <AvaloniaResource Include="Assets\images\logo (26).png" />
+      <None Remove="Assets\images\cloud_svg.svg" />
+      <AvaloniaResource Include="Assets\images\cloud_svg.svg" />
+      <None Remove="Assets\fonts\Phosphor-Fill.ttf" />
+      <AvaloniaResource Include="Assets\fonts\Phosphor-Fill.ttf" />
+      <None Remove="Assets\images\house-fill.svg" />
+      <AvaloniaResource Include="Assets\images\house-fill.svg" />
+    </ItemGroup>
+</Project>

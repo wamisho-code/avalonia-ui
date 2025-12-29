@@ -1,0 +1,71 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:svg="clr-namespace:Avalonia.Svg.Skia;assembly=Avalonia.Svg.Skia"
+        
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="1024" Height="600"
+        x:Class="AvaloniaApplication1.MainWindow"
+        Title="AvaloniaApplication1">
+    
+    
+    <Grid 
+        ColumnDefinitions="200,*"
+        Background="#1E3A8A"  
+    >
+        <Border
+            Padding="10"
+            Grid.Column="0"
+            Background="#26588A"
+            >
+            <Grid  RowDefinitions="*,Auto">
+                <StackPanel Spacing="12">
+                    <Image
+                        Source="{SvgImage /Assets/images/cloud_svg.svg}"
+                        Height="80"
+                        VerticalAlignment="Top"
+                        HorizontalAlignment="Left"
+                        ></Image>
+                    <Button
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                            >
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                            <Image Source="{SvgImage /Assets/images/house-fill.svg}"
+                                   Width="24" Height="20"
+                                   VerticalAlignment="Center"/>
+
+                            <TextBlock Text="Home"
+                                       VerticalAlignment="Center"
+                                       FontSize="18"/>
+                        </StackPanel>
+
+                        
+                    </Button>
+                    <Button Content="Process" 
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                    ></Button>
+                    <Button Content="Actions" 
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                    ></Button>
+                    <Button Content="Report" 
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                    ></Button>
+                    <Button Content="History" 
+                            
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                    ></Button>
+                </StackPanel>
+                <Button Grid.Row="1"
+                        Content="Setting"
+                        
+                        ></Button>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
